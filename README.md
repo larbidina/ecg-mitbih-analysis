@@ -13,6 +13,10 @@ Projet d'initiation au traitement de signal biomédical en Python sur les 10 pre
 
 - **Pics R détectés** : 13 pics
 - **Rythme cardiaque moyen** : ~74,4 BPM
+- ## Visualisation des résultats
+
+![Signal ECG brut vs filtré, spectre FFT et détection des ondes R](téléchargement.png)
+
 
 ## Limites et pistes d'amélioration
 
